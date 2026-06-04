@@ -1,0 +1,18 @@
+# Predictive Maintenance Pipeline Configuration
+
+data:
+  n_samples: 5000
+  seed: 42
+
+features:
+  window_sizes: [5, 10, 20]
+  lag_values: [1, 3, 6]
+
+training:
+  test_size: 0.2
+  cv_folds: 5
+
+paths:
+  model_output: models/best_model.pkl
+  report_output: reports/ml_report.html
+  data_output: data/sensor_data.csv
